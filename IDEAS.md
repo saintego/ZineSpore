@@ -169,7 +169,7 @@ nostr-post already supports lists (kinds 10003 and 30003). Nostr's list standard
 
 ### Stats and gig diary
 
-Counts and highlights from your own history: concerts seen last month or this year, bands seen and how often, venues, cities, styles, liked bands. It needs a private "I was there" marker, because a "Going" RSVP is only a plan. Computed on the device, private by default, publishing opt-in, no badges or streaks. Details in [#44](https://github.com/saintego/zinespore/issues/44).
+Counts and highlights from your own history: concerts seen last month or this year, bands seen and how often, venues, cities, styles, liked bands. The source is your own RSVPs: "Going" on a past event counts as seen, and you change it to "Can't go" if you missed it, so no extra marker. Computed on the device and shown only to you, a public stats page is opt-in, and there are no badges or streaks. Gigs from before ZineSpore go into a private history. Details in [#44](https://github.com/saintego/zinespore/issues/44).
 
 ### Suggestions
 
