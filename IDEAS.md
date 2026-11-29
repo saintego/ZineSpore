@@ -149,7 +149,7 @@ Group chat is planned in nostr-post (a separate package, issues #294-#306). It c
 
 ## Personal lists and suggestions
 
-Issues: [#42](https://github.com/saintego/zinespore/issues/42), [#10](https://github.com/saintego/zinespore/issues/10), [#11](https://github.com/saintego/zinespore/issues/11); [nostr-post #34](https://github.com/saintego/nostr-post/issues/34), [nostr-post #35](https://github.com/saintego/nostr-post/issues/35), [nostr-post #331](https://github.com/saintego/nostr-post/issues/331)
+Issues: [#44](https://github.com/saintego/zinespore/issues/44), [#42](https://github.com/saintego/zinespore/issues/42), [#10](https://github.com/saintego/zinespore/issues/10), [#11](https://github.com/saintego/zinespore/issues/11); [nostr-post #34](https://github.com/saintego/nostr-post/issues/34), [nostr-post #35](https://github.com/saintego/nostr-post/issues/35), [nostr-post #331](https://github.com/saintego/nostr-post/issues/331)
 
 Each reader keeps their own lists, and the site suggests gigs and music from them.
 
@@ -166,6 +166,10 @@ nostr-post already supports lists (kinds 10003 and 30003). Nostr's list standard
 
 - Taste is personal. Lists are **private by default**, encrypted inside the list event (NIP-51 allows private items), with an option to publish a list.
 - Public lists make nice profile pages ("my 10 favorite albums") and are what other readers can discover.
+
+### Stats and gig diary
+
+Counts and highlights from your own history: concerts seen last month or this year, bands seen and how often, venues, cities, styles, liked bands. It needs a private "I was there" marker, because a "Going" RSVP is only a plan. Computed on the device, private by default, publishing opt-in, no badges or streaks. Details in [#44](https://github.com/saintego/zinespore/issues/44).
 
 ### Suggestions
 
