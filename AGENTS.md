@@ -6,7 +6,7 @@ Guidance for AI agents and humans working in this repo. Claude Code reads it thr
 
 - **Issues are the plan.** Every feature, fix, open decision and piece of work is a GitHub issue. A new idea becomes an issue first, not a new section in IDEAS.md.
 - **IDEAS.md is the concept.** It holds the vision, principles, name and research notes (what we learned about Gancio, Spotify, Last.fm and so on). It is not a task list or a build order. Every section links to its issues.
-- **Issue #37 is the build order.** Add new issues to its checklist; don't keep an order anywhere else.
+- **Issue #37 is the build order for ZineSpore (music).** The base's build order is saintego/sporestr#1. Add new issues to the checklist of the repo they belong to; don't keep an order anywhere else.
 - Add to IDEAS.md only when there is new research or a new principle, and link the issues that come from it.
 - When an issue is added, closed or renamed, update the links in IDEAS.md and the checklist in #37.
 
@@ -32,7 +32,7 @@ Guidance for AI agents and humans working in this repo. Claude Code reads it thr
 - **Community base** (`sporestr`, shipped as a CDN build first, npm later, [#47](https://github.com/saintego/zinespore/issues/47)) is the generic platform: events, posts, chat layers, filters, themes, review pool, importers, deploy, spore config.
 - **ZineSpore** is the music distribution on top: bands, albums, star reviews, posters, style taxonomy, music services, diary and stats.
 - The base never imports from ZineSpore. A spore that needs music code is in the wrong place.
-- Until the base repo exists, all issues live here with the label `core` or `music`. New issues get one of them.
+- The base repo exists: saintego/sporestr. Core issues were moved there; its build order is saintego/sporestr#1. New core issues go there, new music issues here.
 
 ## Principles
 

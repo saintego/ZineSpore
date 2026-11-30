@@ -4,7 +4,7 @@ Notes from the first brainstorm (November 2026). Nothing here is final.
 
 ## Vision
 
-Issues: [#45](https://github.com/saintego/zinespore/issues/45), [#31](https://github.com/saintego/zinespore/issues/31), [#1](https://github.com/saintego/zinespore/issues/1), [#27](https://github.com/saintego/zinespore/issues/27)
+Issues: [sporestr#36](https://github.com/saintego/sporestr/issues/36), [sporestr#24](https://github.com/saintego/sporestr/issues/24), [sporestr#2](https://github.com/saintego/sporestr/issues/2), [#27](https://github.com/saintego/zinespore/issues/27)
 
 An underground zine for the gig scene, running on Nostr through the nostr-post library. It has two audiences:
 
@@ -25,7 +25,7 @@ It is also a real-world test of nostr-post's theming and plugin system.
 - **Why it matters:** small scenes get global reach without a big platform in between, and touring bands are found by scenes they've never played.
 
 - **Two repos:** a generic community base, `sporestr` (events, posts, chat, filters, themes) and ZineSpore, the music distribution on top of it (bands, albums, star reviews). Issues are labelled `core` or `music` until the base repo exists. See [#47](https://github.com/saintego/zinespore/issues/47).
-- **Two launch spores:** the underground music scene, and a second one for the Czech and Slovak libertarian / ancap community (events and RSS, light and dark themes in black, white and gold). The same engine, different config, themes and copy. It proves the spore model with a second audience; whether it fits today's Nostr users better is a guess. See [#45](https://github.com/saintego/zinespore/issues/45). A variant is a platform for Bitcoin local communities, with an orange accent and chat on; whether it merges into the second spore or stands alone is open, see [#46](https://github.com/saintego/zinespore/issues/46).
+- **Two launch spores:** the underground music scene, and a second one for the Czech and Slovak libertarian / ancap community (events and RSS, light and dark themes in black, white and gold). The same engine, different config, themes and copy. It proves the spore model with a second audience; whether it fits today's Nostr users better is a guess. See [sporestr#36](https://github.com/saintego/sporestr/issues/36). A variant is a platform for Bitcoin local communities, with an orange accent and chat on; whether it merges into the second spore or stands alone is open, see [sporestr#37](https://github.com/saintego/sporestr/issues/37).
 
 Related: "Multilanguage", "Deploy your own (nsite)", "Filtering scene content".
 
@@ -40,14 +40,14 @@ Issues: [#17](https://github.com/saintego/zinespore/issues/17)
 
 ## Hosting
 
-Issues: [#15](https://github.com/saintego/zinespore/issues/15), [#1](https://github.com/saintego/zinespore/issues/1)
+Issues: [sporestr#12](https://github.com/saintego/sporestr/issues/12), [sporestr#2](https://github.com/saintego/sporestr/issues/2)
 
 - Primary: an **nsite** (static site served over Nostr/Blossom).
 - Mirror on a normal domain for discovery and for people without nsite gateways.
 
 ## Content
 
-Issues: [#1](https://github.com/saintego/zinespore/issues/1), [#6](https://github.com/saintego/zinespore/issues/6), [#32](https://github.com/saintego/zinespore/issues/32), [#19](https://github.com/saintego/zinespore/issues/19), [#7](https://github.com/saintego/zinespore/issues/7), [#8](https://github.com/saintego/zinespore/issues/8)
+Issues: [sporestr#2](https://github.com/saintego/sporestr/issues/2), [#6](https://github.com/saintego/zinespore/issues/6), [sporestr#25](https://github.com/saintego/sporestr/issues/25), [#19](https://github.com/saintego/zinespore/issues/19), [sporestr#8](https://github.com/saintego/sporestr/issues/8), [#8](https://github.com/saintego/zinespore/issues/8)
 
 | Area | Notes |
 |---|---|
@@ -68,7 +68,7 @@ Issues: [#1](https://github.com/saintego/zinespore/issues/1), [#6](https://githu
 
 ## Themes
 
-Issues: [#2](https://github.com/saintego/zinespore/issues/2), [#26](https://github.com/saintego/zinespore/issues/26)
+Issues: [sporestr#3](https://github.com/saintego/sporestr/issues/3), [sporestr#20](https://github.com/saintego/sporestr/issues/20)
 
 All three run on the same theme tokens (fonts, palette, image filters) exposed as CSS variables.
 
@@ -80,7 +80,7 @@ Venues get their own theme on the same token system.
 
 ## Venue embed
 
-Issues: [#3](https://github.com/saintego/zinespore/issues/3), [#4](https://github.com/saintego/zinespore/issues/4), [#33](https://github.com/saintego/zinespore/issues/33)
+Issues: [sporestr#4](https://github.com/saintego/sporestr/issues/4), [sporestr#5](https://github.com/saintego/sporestr/issues/5), [sporestr#26](https://github.com/saintego/sporestr/issues/26)
 
 - nostr-post already uses web components, so the embed is a thin wrapper.
 - One script tag plus a custom element, e.g. `<zs-venue-calendar npub="…" theme="…" view="month">`.
@@ -96,7 +96,7 @@ Issues: [#3](https://github.com/saintego/zinespore/issues/3), [#4](https://githu
 
 ## Data intake
 
-Issues: [#13](https://github.com/saintego/zinespore/issues/13), [#38](https://github.com/saintego/zinespore/issues/38), [#20](https://github.com/saintego/zinespore/issues/20), [#9](https://github.com/saintego/zinespore/issues/9)
+Issues: [sporestr#10](https://github.com/saintego/sporestr/issues/10), [sporestr#30](https://github.com/saintego/sporestr/issues/30), [sporestr#15](https://github.com/saintego/sporestr/issues/15), [#9](https://github.com/saintego/zinespore/issues/9)
 
 Several ways to feed content in, side by side:
 
@@ -118,7 +118,7 @@ This fills album pages with reviews while respecting copyright and sending reade
 
 ## Travel mode (switching focus)
 
-Issues: [#41](https://github.com/saintego/zinespore/issues/41), [#29](https://github.com/saintego/zinespore/issues/29); [nostr-post #118](https://github.com/saintego/nostr-post/issues/118)
+Issues: [sporestr#33](https://github.com/saintego/sporestr/issues/33), [sporestr#22](https://github.com/saintego/sporestr/issues/22); [nostr-post #118](https://github.com/saintego/nostr-post/issues/118)
 
 A reader has a home scene and can switch focus to another place, e.g. "Berlin, Nov 20-24", to see what's on there.
 
@@ -130,7 +130,7 @@ A reader has a home scene and can switch focus to another place, e.g. "Berlin, N
 
 ## Chat (opt-in, later)
 
-Issues: [#30](https://github.com/saintego/zinespore/issues/30), [#46](https://github.com/saintego/zinespore/issues/46); [nostr-post #294](https://github.com/saintego/nostr-post/issues/294), [nostr-post #299](https://github.com/saintego/nostr-post/issues/299), [nostr-post #319](https://github.com/saintego/nostr-post/issues/319)
+Issues: [sporestr#23](https://github.com/saintego/sporestr/issues/23), [sporestr#37](https://github.com/saintego/sporestr/issues/37); [nostr-post #294](https://github.com/saintego/nostr-post/issues/294), [nostr-post #299](https://github.com/saintego/nostr-post/issues/299), [nostr-post #319](https://github.com/saintego/nostr-post/issues/319)
 
 Group chat is planned in nostr-post (a separate package, issues #294-#306). It could be useful here, but it could easily become noise, so it starts small and optional.
 
@@ -149,11 +149,11 @@ Group chat is planned in nostr-post (a separate package, issues #294-#306). It c
 - **Public channels:** later, maybe, and only if a scene wants one and has moderators.
 - **Security:** the secure private mode is the default, and a downgrade has to be explicit. This follows nostr-post's chat design (#299).
 - **Honest about limits:** a group's members can still copy or share what's said. Encryption protects the content from relays, not from the people in the chat.
-- **Decision:** build it when a pilot asks; the Bitcoin communities pilot ([#46](https://github.com/saintego/zinespore/issues/46)) does. It still waits for nostr-post's chat package.
+- **Decision:** build it when a pilot asks; the Bitcoin communities pilot ([sporestr#37](https://github.com/saintego/sporestr/issues/37)) does. It still waits for nostr-post's chat package.
 
 ## Personal lists and suggestions
 
-Issues: [#44](https://github.com/saintego/zinespore/issues/44), [#42](https://github.com/saintego/zinespore/issues/42), [#10](https://github.com/saintego/zinespore/issues/10), [#11](https://github.com/saintego/zinespore/issues/11); [nostr-post #34](https://github.com/saintego/nostr-post/issues/34), [nostr-post #35](https://github.com/saintego/nostr-post/issues/35), [nostr-post #331](https://github.com/saintego/nostr-post/issues/331)
+Issues: [#44](https://github.com/saintego/zinespore/issues/44), [sporestr#34](https://github.com/saintego/sporestr/issues/34), [sporestr#9](https://github.com/saintego/sporestr/issues/9), [#11](https://github.com/saintego/zinespore/issues/11); [nostr-post #34](https://github.com/saintego/nostr-post/issues/34), [nostr-post #35](https://github.com/saintego/nostr-post/issues/35), [nostr-post #331](https://github.com/saintego/nostr-post/issues/331)
 
 Each reader keeps their own lists, and the site suggests gigs and music from them.
 
@@ -238,7 +238,7 @@ Goal: the site is useful even while Nostr content is empty, and readers can brin
 
 ## Multilanguage
 
-Issues: [#14](https://github.com/saintego/zinespore/issues/14), [#35](https://github.com/saintego/zinespore/issues/35), [#36](https://github.com/saintego/zinespore/issues/36); [nostr-post #266](https://github.com/saintego/nostr-post/issues/266)
+Issues: [sporestr#11](https://github.com/saintego/sporestr/issues/11), [sporestr#28](https://github.com/saintego/sporestr/issues/28), [sporestr#29](https://github.com/saintego/sporestr/issues/29); [nostr-post #266](https://github.com/saintego/nostr-post/issues/266)
 
 Goal: translations for articles, reviews and venue descriptions, without paying for a translation API. Should live in nostr-post so every app on it gets it.
 
@@ -297,7 +297,7 @@ Separate from content. Key/value JSON catalogs in the repo, one file per languag
 
 ## Deploy your own (nsite)
 
-Issues: [#15](https://github.com/saintego/zinespore/issues/15), [#24](https://github.com/saintego/zinespore/issues/24), [#31](https://github.com/saintego/zinespore/issues/31)
+Issues: [sporestr#12](https://github.com/saintego/sporestr/issues/12), [sporestr#18](https://github.com/saintego/sporestr/issues/18), [sporestr#24](https://github.com/saintego/sporestr/issues/24)
 
 Anyone can run their own ZineSpore: a venue, a collective, a city scene. Each one is a separate nsite on the same data.
 
@@ -332,7 +332,7 @@ Look and format:
 
 ## Seeding with public data
 
-Issues: [#43](https://github.com/saintego/zinespore/issues/43), [#13](https://github.com/saintego/zinespore/issues/13), [#22](https://github.com/saintego/zinespore/issues/22), [#34](https://github.com/saintego/zinespore/issues/34); [nostr-post #122](https://github.com/saintego/nostr-post/issues/122), [nostr-post #330](https://github.com/saintego/nostr-post/issues/330)
+Issues: [sporestr#35](https://github.com/saintego/sporestr/issues/35), [sporestr#10](https://github.com/saintego/sporestr/issues/10), [sporestr#17](https://github.com/saintego/sporestr/issues/17), [sporestr#27](https://github.com/saintego/sporestr/issues/27); [nostr-post #122](https://github.com/saintego/nostr-post/issues/122), [nostr-post #330](https://github.com/saintego/nostr-post/issues/330)
 
 Importing public gig listings makes the site look full from day one.
 
@@ -345,7 +345,7 @@ Importing public gig listings makes the site look full from day one.
 
 ### Review pool: importers propose, local people decide
 
-Importers don't publish; they prepare candidates (an unsigned event plus its source data). Local auditors who know the scene review the candidates for their area and sign the right ones, or reject them. That puts the final say with people, spreads the work by place, and keeps bot output out of the feeds until someone vouches for it. Open decisions: whether the auditor signs as author or endorses a labelled "unverified" event, and where the pool lives (shared Evolu, encrypted on Nostr, or public candidate events). Details in [#43](https://github.com/saintego/zinespore/issues/43).
+Importers don't publish; they prepare candidates (an unsigned event plus its source data). Local auditors who know the scene review the candidates for their area and sign the right ones, or reject them. That puts the final say with people, spreads the work by place, and keeps bot output out of the feeds until someone vouches for it. Open decisions: whether the auditor signs as author or endorses a labelled "unverified" event, and where the pool lives (shared Evolu, encrypted on Nostr, or public candidate events). Details in [sporestr#35](https://github.com/saintego/sporestr/issues/35).
 
 ### Existing bridge found
 
@@ -369,7 +369,7 @@ Our importer should: set `start_tzid`, add a source tag, de-duplicate tags, buil
 
 ## Filtering scene content from the rest of Nostr
 
-Issues: [#42](https://github.com/saintego/zinespore/issues/42), [#41](https://github.com/saintego/zinespore/issues/41), [#5](https://github.com/saintego/zinespore/issues/5), [#34](https://github.com/saintego/zinespore/issues/34); [nostr-post #326](https://github.com/saintego/nostr-post/issues/326), [nostr-post #327](https://github.com/saintego/nostr-post/issues/327)
+Issues: [sporestr#34](https://github.com/saintego/sporestr/issues/34), [sporestr#33](https://github.com/saintego/sporestr/issues/33), [sporestr#6](https://github.com/saintego/sporestr/issues/6), [sporestr#27](https://github.com/saintego/sporestr/issues/27); [nostr-post #326](https://github.com/saintego/nostr-post/issues/326), [nostr-post #327](https://github.com/saintego/nostr-post/issues/327)
 
 Start from trusted sources and show only those. From strongest to weakest:
 
@@ -384,11 +384,11 @@ Start with 1 and 2. Add web of trust once the scene is big enough.
 
 ### Shareable filter links
 
-Every filter (city, venue, style, band, date range, view) is a link that can be shared, subscribed to as `.ics` or RSS, and saved as a view. nostr-post's gigs example already keeps city, genre and view in the page link. Details in [#41](https://github.com/saintego/zinespore/issues/41).
+Every filter (city, venue, style, band, date range, view) is a link that can be shared, subscribed to as `.ics` or RSS, and saved as a view. nostr-post's gigs example already keeps city, genre and view in the page link. Details in [sporestr#33](https://github.com/saintego/sporestr/issues/33).
 
 ### Live calendar feeds
 
-A calendar you subscribe to once (Google, Apple, Outlook) keeps itself up to date: your "Going" and "Maybe" events, a saved view, a venue's calendar. Importing a downloaded `.ics` is only a one-time copy. The catch is a stable URL: a static nsite can't serve fresh data, and I believe Blossom file URLs change with the content, so this needs a stateless feed gateway or cron-generated static files. RSVPs are public Nostr events, so personal feeds are opt-in. Details in [#42](https://github.com/saintego/zinespore/issues/42). The `.ics` export itself needs a change counter, status and RSVP mapping: [nostr-post #372](https://github.com/saintego/nostr-post/issues/372).
+A calendar you subscribe to once (Google, Apple, Outlook) keeps itself up to date: your "Going" and "Maybe" events, a saved view, a venue's calendar. Importing a downloaded `.ics` is only a one-time copy. The catch is a stable URL: a static nsite can't serve fresh data, and I believe Blossom file URLs change with the content, so this needs a stateless feed gateway or cron-generated static files. RSVPs are public Nostr events, so personal feeds are opt-in. Details in [sporestr#34](https://github.com/saintego/sporestr/issues/34). The `.ics` export itself needs a change counter, status and RSVP mapping: [nostr-post #372](https://github.com/saintego/nostr-post/issues/372).
 
 ### Hashtags as the open door
 
@@ -411,7 +411,7 @@ Issues: [nostr-post #328](https://github.com/saintego/nostr-post/issues/328), [n
 
 ## Venue map
 
-Issues: [#39](https://github.com/saintego/zinespore/issues/39), [#3](https://github.com/saintego/zinespore/issues/3), [#4](https://github.com/saintego/zinespore/issues/4), [#29](https://github.com/saintego/zinespore/issues/29); nostr-post [#177](https://github.com/saintego/nostr-post/issues/177), [#187](https://github.com/saintego/nostr-post/issues/187), [#118](https://github.com/saintego/nostr-post/issues/118)
+Issues: [sporestr#31](https://github.com/saintego/sporestr/issues/31), [sporestr#4](https://github.com/saintego/sporestr/issues/4), [sporestr#5](https://github.com/saintego/sporestr/issues/5), [sporestr#22](https://github.com/saintego/sporestr/issues/22); nostr-post [#177](https://github.com/saintego/nostr-post/issues/177), [#187](https://github.com/saintego/nostr-post/issues/187), [#118](https://github.com/saintego/nostr-post/issues/118)
 
 A map of venues and scene places, with extendable layers, modelled on the worldtrip.guide subculture map.
 
@@ -422,7 +422,7 @@ A map of venues and scene places, with extendable layers, modelled on the worldt
 
 ## Venue social sources
 
-Issues: [#40](https://github.com/saintego/zinespore/issues/40), [#38](https://github.com/saintego/zinespore/issues/38), [#13](https://github.com/saintego/zinespore/issues/13), [#20](https://github.com/saintego/zinespore/issues/20), [#22](https://github.com/saintego/zinespore/issues/22), [#34](https://github.com/saintego/zinespore/issues/34)
+Issues: [sporestr#32](https://github.com/saintego/sporestr/issues/32), [sporestr#30](https://github.com/saintego/sporestr/issues/30), [sporestr#10](https://github.com/saintego/sporestr/issues/10), [sporestr#15](https://github.com/saintego/sporestr/issues/15), [sporestr#17](https://github.com/saintego/sporestr/issues/17), [sporestr#27](https://github.com/saintego/sporestr/issues/27)
 
 The long-term wish: events created from the places venues already post, automatically or after review.
 
