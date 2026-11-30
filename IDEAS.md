@@ -24,7 +24,7 @@ It is also a real-world test of nostr-post's theming and plugin system.
 - **Local decides what to show, not what exists:** each spore filters and curates (trusted calendars, scene tags, styles) without owning or hiding the data from others.
 - **Why it matters:** small scenes get global reach without a big platform in between, and touring bands are found by scenes they've never played.
 
-- **Two repos:** a generic community base (events, posts, chat, filters, themes) and ZineSpore, the music distribution on top of it (bands, albums, star reviews). Issues are labelled `core` or `music` until the base repo exists. See [#47](https://github.com/saintego/zinespore/issues/47).
+- **Two repos:** a generic community base, `sporestr` (events, posts, chat, filters, themes) and ZineSpore, the music distribution on top of it (bands, albums, star reviews). Issues are labelled `core` or `music` until the base repo exists. See [#47](https://github.com/saintego/zinespore/issues/47).
 - **Two launch spores:** the underground music scene, and a second one for the Czech and Slovak libertarian / ancap community (events and RSS, light and dark themes in black, white and gold). The same engine, different config, themes and copy. It proves the spore model with a second audience; whether it fits today's Nostr users better is a guess. See [#45](https://github.com/saintego/zinespore/issues/45). A variant is a platform for Bitcoin local communities, with an orange accent and chat on; whether it merges into the second spore or stands alone is open, see [#46](https://github.com/saintego/zinespore/issues/46).
 
 Related: "Multilanguage", "Deploy your own (nsite)", "Filtering scene content".

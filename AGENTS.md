@@ -29,7 +29,7 @@ Guidance for AI agents and humans working in this repo. Claude Code reads it thr
 
 ## Two repos: community base and ZineSpore
 
-- **Community base** (name open, shipped as a CDN build first, npm later, [#47](https://github.com/saintego/zinespore/issues/47)) is the generic platform: events, posts, chat layers, filters, themes, review pool, importers, deploy, spore config.
+- **Community base** (`sporestr`, shipped as a CDN build first, npm later, [#47](https://github.com/saintego/zinespore/issues/47)) is the generic platform: events, posts, chat layers, filters, themes, review pool, importers, deploy, spore config.
 - **ZineSpore** is the music distribution on top: bands, albums, star reviews, posters, style taxonomy, music services, diary and stats.
 - The base never imports from ZineSpore. A spore that needs music code is in the wrong place.
 - Until the base repo exists, all issues live here with the label `core` or `music`. New issues get one of them.
