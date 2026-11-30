@@ -30,7 +30,7 @@ Guidance for AI agents and humans working in this repo. Claude Code reads it thr
 ## Principles
 
 - Local scenes, global information: a spore decides what it shows, not what exists.
-- No crypto or "decentralized" wording in public text; explain in zine language.
+- Each spore sets its own public tone. The music spore avoids crypto and "decentralized" wording (its audience distrusts it) and explains in zine language.
 - Users' API keys and listening history stay on their device (synced through evolustr), never published to Nostr.
 - Third-party data is cached locally; only our own content and IDs or links go to Nostr.
 - Imported content always links to its source and can be opted out of and claimed.

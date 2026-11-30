@@ -4,7 +4,7 @@ Notes from the first brainstorm (November 2026). Nothing here is final.
 
 ## Vision
 
-Issues: [#31](https://github.com/saintego/zinespore/issues/31), [#1](https://github.com/saintego/zinespore/issues/1), [#27](https://github.com/saintego/zinespore/issues/27)
+Issues: [#45](https://github.com/saintego/zinespore/issues/45), [#31](https://github.com/saintego/zinespore/issues/31), [#1](https://github.com/saintego/zinespore/issues/1), [#27](https://github.com/saintego/zinespore/issues/27)
 
 An underground zine for the gig scene, running on Nostr through the nostr-post library. It has two audiences:
 
@@ -23,6 +23,8 @@ It is also a real-world test of nostr-post's theming and plugin system.
   - A band's wiki page is edited by fans in several cities and shown everywhere.
 - **Local decides what to show, not what exists:** each spore filters and curates (trusted calendars, scene tags, styles) without owning or hiding the data from others.
 - **Why it matters:** small scenes get global reach without a big platform in between, and touring bands are found by scenes they've never played.
+
+- **Two launch spores:** the underground music scene, and a second one for the Czech and Slovak libertarian / ancap community (events and RSS, light and dark themes in black, white and gold). The same engine, different config, themes and copy. It proves the spore model with a second audience; whether it fits today's Nostr users better is a guess. See [#45](https://github.com/saintego/zinespore/issues/45).
 
 Related: "Multilanguage", "Deploy your own (nsite)", "Filtering scene content".
 
