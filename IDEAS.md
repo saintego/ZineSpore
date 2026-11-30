@@ -129,7 +129,7 @@ A reader has a home scene and can switch focus to another place, e.g. "Berlin, N
 
 ## Chat (opt-in, later)
 
-Issues: [#30](https://github.com/saintego/zinespore/issues/30); [nostr-post #294](https://github.com/saintego/nostr-post/issues/294), [nostr-post #299](https://github.com/saintego/nostr-post/issues/299), [nostr-post #319](https://github.com/saintego/nostr-post/issues/319)
+Issues: [#30](https://github.com/saintego/zinespore/issues/30), [#46](https://github.com/saintego/zinespore/issues/46); [nostr-post #294](https://github.com/saintego/nostr-post/issues/294), [nostr-post #299](https://github.com/saintego/nostr-post/issues/299), [nostr-post #319](https://github.com/saintego/nostr-post/issues/319)
 
 Group chat is planned in nostr-post (a separate package, issues #294-#306). It could be useful here, but it could easily become noise, so it starts small and optional.
 
@@ -137,7 +137,8 @@ Group chat is planned in nostr-post (a separate package, issues #294-#306). It c
 
 - **Around one gig:** rides, who's going, where to meet.
 - **A crew, band or small scene:** a private group.
-- **Moving communities off WhatsApp and Telegram:** many scenes organize in those groups, with weak privacy: phone numbers are shared, the company holds metadata, and groups die when the account owner leaves. Private end-to-end encrypted chat on Nostr (WhiteNoise/Marmot, NIP-17) is a better home. ZineSpore can offer a "move your group here" path with an invite link on the scene or venue page.
+- **Any community, in layers:** chat is a general feature, not tied to one spore. A community can have a small moderators' chat, a bigger general chat and sub-chats (a city, topic, event or crew) that members or moderators create.
+- **Moving communities off WhatsApp and Telegram:** many scenes organize in those groups (and the Bitcoin 21 meetups in Signal groups), with weak privacy: phone numbers are shared, the company holds metadata, and groups die when the account owner leaves. Private end-to-end encrypted chat on Nostr (WhiteNoise/Marmot, NIP-17) is a better home. ZineSpore can offer a "move your group here" path with an invite link on the scene or venue page.
 
 ### Rules
 
@@ -147,7 +148,7 @@ Group chat is planned in nostr-post (a separate package, issues #294-#306). It c
 - **Public channels:** later, maybe, and only if a scene wants one and has moderators.
 - **Security:** the secure private mode is the default, and a downgrade has to be explicit. This follows nostr-post's chat design (#299).
 - **Honest about limits:** a group's members can still copy or share what's said. Encryption protects the content from relays, not from the people in the chat.
-- **Decision:** build it only after the pilot venues ask for it.
+- **Decision:** build it when a pilot asks; the Bitcoin communities pilot ([#46](https://github.com/saintego/zinespore/issues/46)) does. It still waits for nostr-post's chat package.
 
 ## Personal lists and suggestions
 
