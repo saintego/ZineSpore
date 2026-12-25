@@ -2,6 +2,13 @@
 
 Guidance for AI agents and humans working in this repo. Claude Code reads it through CLAUDE.md.
 
+**The kit and a manifest first**, before any code (the kit's `AGENTS.md` has the whole rule):
+
+- **Warn the user before you write code for something the [kit](https://github.com/stufftr-org/kit) or a manifest does, or is planned to do.** Look first at the kit's components, packages and open issues. Say what you would write, what exists or is planned for it, and how to do it with that, also when that way is more work. Start only after the user has chosen.
+- Something the kit can't do yet is a missing component there: an issue in the kit, not code here.
+- Some things do need code (e.g. a poster creator): the user decides that.
+- Code by design: the PWA and the signer.
+
 ## Where things go
 
 - **Issues are the plan.** Every feature, fix, open decision and piece of work is a GitHub issue. A new idea becomes an issue first, not a new section in IDEAS.md.
