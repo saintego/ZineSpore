@@ -1,0 +1,817 @@
+{
+  "$schema": "stufftr:manifest@0.1.0",
+  "id": "prague-gigs",
+  "version": "0.1.0",
+  "metadata": {
+    "name": "Prague gigs",
+    "description": "Where our friends go, and how it was"
+  },
+  "persist": {
+    "/view": "device",
+    "/genre": "device",
+    "/theme": "private"
+  },
+  "body": [
+    {
+      "format": "json-render@0.24",
+      "spec": {
+        "root": "menu",
+        "state": {
+          "section": "gigs",
+          "view": "list",
+          "genre": [],
+          "theme": {
+            "design": "bootstrap",
+            "scheme": "light",
+            "seeds": {
+              "primary": "#000000",
+              "surface": "#ffffff"
+            },
+            "font": "Courier New, Courier, monospace",
+            "roundness": 0,
+            "elevation": 0,
+            "parts": {
+              "*": {
+                "media": {
+                  "filter": "grayscale(1) contrast(1.2)"
+                },
+                "avatar": {
+                  "filter": "grayscale(1) contrast(1.2)"
+                }
+              }
+            }
+          }
+        },
+        "elements": {
+          "menu": {
+            "type": "StrMenu",
+            "props": {
+              "selected": {
+                "$bindState": "/section"
+              }
+            },
+            "children": [
+              "gigs",
+              "news",
+              "articles",
+              "bands",
+              "gallery",
+              "map",
+              "talk",
+              "settings"
+            ]
+          },
+          "gigs": {
+            "type": "StrSection",
+            "props": {
+              "label": "Gigs",
+              "icon": "date"
+            },
+            "children": [
+              "genre",
+              "views",
+              "agenda",
+              "addGig",
+              "import"
+            ]
+          },
+          "genre": {
+            "type": "StrCombo",
+            "props": {
+              "label": "Genre",
+              "options": [
+                "punk",
+                "metal",
+                "hardcore",
+                "rock",
+                "indie",
+                "electronic",
+                "techno",
+                "jazz",
+                "hip-hop",
+                "folk"
+              ],
+              "value": {
+                "$bindState": "/genre"
+              }
+            },
+            "children": []
+          },
+          "views": {
+            "type": "StrCombo",
+            "props": {
+              "label": "View",
+              "single": true,
+              "options": [
+                {
+                  "value": "list",
+                  "label": "List"
+                },
+                {
+                  "value": "month",
+                  "label": "Month"
+                }
+              ],
+              "value": {
+                "$bindState": "/view"
+              }
+            },
+            "children": []
+          },
+          "agenda": {
+            "type": "StrAgenda",
+            "props": {
+              "authors": "30000:JAN:prague-gigs",
+              "postType": "30078:JAN:stufftr:gigs-gig-v1",
+              "tags": {
+                "t": {
+                  "$state": "/genre"
+                }
+              },
+              "view": {
+                "$bindState": "/view"
+              },
+              "eventZones": true,
+              "lockFilters": [
+                "authors"
+              ]
+            },
+            "children": []
+          },
+          "addGig": {
+            "type": "StrSection",
+            "props": {
+              "label": "Add a gig"
+            },
+            "children": [
+              "gigForm"
+            ],
+            "visible": {
+              "$state": "/host/signedIn"
+            }
+          },
+          "gigForm": {
+            "type": "StrPost",
+            "props": {
+              "postType": "30078:JAN:stufftr:gigs-gig-v1"
+            },
+            "children": []
+          },
+          "import": {
+            "type": "StrSection",
+            "props": {
+              "label": "Bring in my calendar file"
+            },
+            "children": [
+              "calendar"
+            ],
+            "visible": {
+              "$state": "/host/signedIn"
+            }
+          },
+          "calendar": {
+            "type": "StrCalendarImport",
+            "props": {
+              "postType": "30078:JAN:stufftr:gigs-gig-v1"
+            },
+            "children": []
+          },
+          "posts": {
+            "type": "StrFeed",
+            "props": {
+              "label": "From us",
+              "kinds": [
+                1
+              ],
+              "authors": "30000:JAN:prague-gigs",
+              "limit": 20
+            },
+            "children": []
+          },
+          "press": {
+            "type": "StrFeed",
+            "props": {
+              "label": "From bands, labels and other zines",
+              "kinds": [
+                1
+              ],
+              "authors": "30000:JAN:prague-gigs-press",
+              "limit": 20
+            },
+            "children": []
+          },
+          "articles": {
+            "type": "StrSection",
+            "props": {
+              "label": "Articles"
+            },
+            "children": [
+              "interviews",
+              "albumOfMonth",
+              "concerts",
+              "albums",
+              "other"
+            ]
+          },
+          "interviews": {
+            "type": "StrFeed",
+            "props": {
+              "label": "Interviews",
+              "kinds": [
+                30023
+              ],
+              "authors": "30000:JAN:prague-gigs",
+              "tags": {
+                "t": "interview"
+              }
+            },
+            "children": []
+          },
+          "albumOfMonth": {
+            "type": "StrFeed",
+            "props": {
+              "label": "Album of the month",
+              "kinds": [
+                30023
+              ],
+              "authors": "30000:JAN:prague-gigs",
+              "tags": {
+                "t": "album-of-the-month"
+              },
+              "limit": 3
+            },
+            "children": []
+          },
+          "other": {
+            "type": "StrFeed",
+            "props": {
+              "label": "Other",
+              "kinds": [
+                30023
+              ],
+              "authors": "30000:JAN:prague-gigs",
+              "tags": {
+                "t": "article"
+              }
+            },
+            "children": []
+          },
+          "concerts": {
+            "type": "StrSection",
+            "props": {
+              "label": "Concert reviews"
+            },
+            "children": [
+              "concertList",
+              "addConcert"
+            ]
+          },
+          "concertList": {
+            "type": "StrFeed",
+            "props": {
+              "postType": "30078:JAN:stufftr:prague-gigs#concertForm",
+              "authors": "30000:JAN:prague-gigs",
+              "tags": {
+                "t": {
+                  "$state": "/genre"
+                }
+              },
+              "kinds": [
+                30078
+              ]
+            },
+            "children": []
+          },
+          "addConcert": {
+            "type": "StrSection",
+            "props": {
+              "label": "Write about a concert"
+            },
+            "children": [
+              "concertForm"
+            ],
+            "visible": {
+              "$state": "/host/signedIn"
+            }
+          },
+          "concertForm": {
+            "type": "StrPost",
+            "props": {
+              "alt": {
+                "pattern": "Concert review: ${title}, ${rating} of 5",
+                "mode": "text"
+              },
+              "title": "Concert review"
+            },
+            "children": [
+              "concertForm-title",
+              "concertForm-bands",
+              "concertForm-rating",
+              "concertForm-review",
+              "concertForm-genres",
+              "concertForm-photos"
+            ]
+          },
+          "albums": {
+            "type": "StrSection",
+            "props": {
+              "label": "Album reviews"
+            },
+            "children": [
+              "albumList",
+              "addAlbum"
+            ]
+          },
+          "albumList": {
+            "type": "StrFeed",
+            "props": {
+              "postType": "30078:JAN:stufftr:prague-gigs#albumForm",
+              "authors": "30000:JAN:prague-gigs",
+              "tags": {
+                "t": {
+                  "$state": "/genre"
+                }
+              },
+              "kinds": [
+                30078
+              ]
+            },
+            "children": []
+          },
+          "addAlbum": {
+            "type": "StrSection",
+            "props": {
+              "label": "Review an album"
+            },
+            "children": [
+              "albumForm"
+            ],
+            "visible": {
+              "$state": "/host/signedIn"
+            }
+          },
+          "albumForm": {
+            "type": "StrPost",
+            "props": {
+              "alt": {
+                "pattern": "Album review: ${album}, ${rating} of 5",
+                "mode": "text"
+              },
+              "title": "Album review"
+            },
+            "children": [
+              "albumForm-album",
+              "albumForm-bands",
+              "albumForm-year",
+              "albumForm-rating",
+              "albumForm-review",
+              "albumForm-listen",
+              "albumForm-genres"
+            ]
+          },
+          "bands": {
+            "type": "StrSection",
+            "props": {
+              "label": "Bands"
+            },
+            "children": [
+              "allBands",
+              "seen",
+              "want"
+            ]
+          },
+          "allBands": {
+            "type": "StrEntities",
+            "props": {
+              "label": "Bands",
+              "dTagSuffix": "-(musician)",
+              "authors": "30000:JAN:prague-gigs"
+            },
+            "children": []
+          },
+          "seen": {
+            "type": "StrListView",
+            "props": {
+              "address": {
+                "$template": "30003:${/host/user}:stufftr:band:seen"
+              }
+            },
+            "children": [],
+            "visible": {
+              "$state": "/host/signedIn"
+            }
+          },
+          "want": {
+            "type": "StrListView",
+            "props": {
+              "address": {
+                "$template": "30003:${/host/user}:stufftr:band:want"
+              }
+            },
+            "children": [],
+            "visible": {
+              "$state": "/host/signedIn"
+            }
+          },
+          "gallery": {
+            "type": "StrSection",
+            "props": {
+              "label": "Photos"
+            },
+            "children": [
+              "photos"
+            ]
+          },
+          "photos": {
+            "type": "StrGallery",
+            "props": {
+              "label": "Photos",
+              "authors": "30000:JAN:prague-gigs",
+              "kinds": [
+                20,
+                30078,
+                31923
+              ]
+            },
+            "children": []
+          },
+          "map": {
+            "type": "StrSection",
+            "props": {
+              "label": "Map",
+              "icon": "place"
+            },
+            "children": [
+              "places"
+            ]
+          },
+          "places": {
+            "type": "StrMap",
+            "props": {
+              "posts": true,
+              "postsLabel": "Gigs and reviews",
+              "kinds": [
+                1,
+                30078,
+                31923
+              ],
+              "manifests": [
+                "gigs-gig-v1",
+                "venue-review-v1"
+              ],
+              "center": {
+                "lat": 50.08,
+                "lon": 14.43
+              },
+              "zoom": 12,
+              "placeType": "venue-entity-v1",
+              "reviews": true,
+              "wiki": true
+            },
+            "children": []
+          },
+          "talk": {
+            "type": "StrSection",
+            "props": {
+              "label": "Talk"
+            },
+            "children": [
+              "comments",
+              "group"
+            ]
+          },
+          "comments": {
+            "type": "StrFeed",
+            "props": {
+              "label": "Latest comments",
+              "kinds": [
+                1111
+              ],
+              "authors": "30000:JAN:prague-gigs",
+              "limit": 10
+            },
+            "children": []
+          },
+          "group": {
+            "type": "StrSection",
+            "props": {
+              "label": "Our chat"
+            },
+            "children": [
+              "chat"
+            ],
+            "visible": {
+              "$state": "/host/signedIn"
+            }
+          },
+          "chat": {
+            "type": "StrChat",
+            "props": {},
+            "children": []
+          },
+          "settings": {
+            "type": "StrSection",
+            "props": {
+              "label": "Look"
+            },
+            "children": [
+              "theme"
+            ]
+          },
+          "theme": {
+            "type": "StrThemeEditor",
+            "props": {
+              "mode": "compact",
+              "apply": "page",
+              "presets": [
+                {
+                  "label": "Zine",
+                  "theme": {
+                    "design": "bootstrap",
+                    "scheme": "light",
+                    "seeds": {
+                      "primary": "#000000",
+                      "surface": "#ffffff"
+                    },
+                    "font": "Courier New, Courier, monospace",
+                    "roundness": 0,
+                    "elevation": 0,
+                    "parts": {
+                      "*": {
+                        "media": {
+                          "filter": "grayscale(1) contrast(1.2)"
+                        },
+                        "avatar": {
+                          "filter": "grayscale(1) contrast(1.2)"
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "label": "Light",
+                  "theme": {
+                    "design": "material",
+                    "scheme": "light"
+                  }
+                },
+                {
+                  "label": "Dark",
+                  "theme": {
+                    "design": "material",
+                    "scheme": "dark"
+                  }
+                }
+              ],
+              "theme": {
+                "$bindState": "/theme"
+              }
+            },
+            "children": []
+          },
+          "concertForm-title": {
+            "type": "StrText",
+            "props": {
+              "label": "Which concert",
+              "type": "string",
+              "required": true,
+              "mapTo": [
+                {
+                  "kind": 30078,
+                  "target": "tag",
+                  "tagName": "title"
+                }
+              ]
+            },
+            "children": []
+          },
+          "concertForm-bands": {
+            "type": "StrEntity",
+            "props": {
+              "label": "Bands",
+              "type": "ref[]",
+              "entityManifest": "gigs-musician-v1",
+              "mapTo": [
+                {
+                  "kind": 30078,
+                  "target": "tag",
+                  "tagName": "a"
+                },
+                {
+                  "kind": 30078,
+                  "target": "content",
+                  "path": "bands"
+                }
+              ]
+            },
+            "children": []
+          },
+          "concertForm-rating": {
+            "type": "StrStars",
+            "props": {
+              "label": "Rating",
+              "type": "number",
+              "schema": {
+                "minimum": 1,
+                "maximum": 5
+              },
+              "required": true,
+              "mapTo": [
+                {
+                  "kind": 30078,
+                  "target": "content",
+                  "path": "rating"
+                }
+              ]
+            },
+            "children": []
+          },
+          "concertForm-review": {
+            "type": "StrMarkdown",
+            "props": {
+              "label": "Review",
+              "schema": {
+                "type": "string",
+                "maxLength": 5000
+              },
+              "mapTo": [
+                {
+                  "kind": 30078,
+                  "target": "content",
+                  "path": "review"
+                }
+              ]
+            },
+            "children": []
+          },
+          "concertForm-genres": {
+            "type": "StrHashtag",
+            "props": {
+              "label": "Genres",
+              "type": "string[]",
+              "mapTo": [
+                {
+                  "kind": 30078,
+                  "target": "tag",
+                  "tagName": "t"
+                }
+              ]
+            },
+            "children": []
+          },
+          "concertForm-photos": {
+            "type": "StrMedia",
+            "props": {
+              "label": "Photos",
+              "type": "string[]",
+              "schema": {
+                "maxItems": 6
+              },
+              "accept": [
+                "image/*"
+              ],
+              "mapTo": [
+                {
+                  "kind": 30078,
+                  "target": "tag",
+                  "tagName": "r"
+                }
+              ]
+            },
+            "children": []
+          },
+          "albumForm-album": {
+            "type": "StrText",
+            "props": {
+              "label": "Album",
+              "type": "string",
+              "required": true,
+              "mapTo": [
+                {
+                  "kind": 30078,
+                  "target": "tag",
+                  "tagName": "title"
+                }
+              ]
+            },
+            "children": []
+          },
+          "albumForm-bands": {
+            "type": "StrEntity",
+            "props": {
+              "label": "Band",
+              "type": "ref[]",
+              "entityManifest": "gigs-musician-v1",
+              "mapTo": [
+                {
+                  "kind": 30078,
+                  "target": "tag",
+                  "tagName": "a"
+                },
+                {
+                  "kind": 30078,
+                  "target": "content",
+                  "path": "bands"
+                }
+              ]
+            },
+            "children": []
+          },
+          "albumForm-year": {
+            "type": "StrNumber",
+            "props": {
+              "label": "Year",
+              "type": "number",
+              "mapTo": [
+                {
+                  "kind": 30078,
+                  "target": "content",
+                  "path": "year"
+                }
+              ]
+            },
+            "children": []
+          },
+          "albumForm-rating": {
+            "type": "StrStars",
+            "props": {
+              "label": "Rating",
+              "type": "number",
+              "schema": {
+                "minimum": 1,
+                "maximum": 5
+              },
+              "required": true,
+              "mapTo": [
+                {
+                  "kind": 30078,
+                  "target": "content",
+                  "path": "rating"
+                }
+              ]
+            },
+            "children": []
+          },
+          "albumForm-review": {
+            "type": "StrMarkdown",
+            "props": {
+              "label": "Review",
+              "schema": {
+                "type": "string",
+                "maxLength": 5000
+              },
+              "mapTo": [
+                {
+                  "kind": 30078,
+                  "target": "content",
+                  "path": "review"
+                }
+              ]
+            },
+            "children": []
+          },
+          "albumForm-listen": {
+            "type": "StrLinks",
+            "props": {
+              "label": "Listen",
+              "type": "string[]",
+              "mapTo": [
+                {
+                  "kind": 30078,
+                  "target": "tag",
+                  "tagName": "r"
+                }
+              ]
+            },
+            "children": []
+          },
+          "albumForm-genres": {
+            "type": "StrHashtag",
+            "props": {
+              "label": "Genres",
+              "type": "string[]",
+              "mapTo": [
+                {
+                  "kind": 30078,
+                  "target": "tag",
+                  "tagName": "t"
+                }
+              ]
+            },
+            "children": []
+          },
+          "news": {
+            "type": "StrSection",
+            "props": {
+              "label": "News"
+            },
+            "children": [
+              "posts",
+              "press"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

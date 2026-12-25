@@ -1,0 +1,34 @@
+{
+  "$schema": "stufftr:manifest@0.1.0",
+  "id": "zine-band-v1",
+  "version": "0.1.0",
+  "metadata": {
+    "name": "Band",
+    "description": "The band page of the gigs example, with your own lists"
+  },
+  "extends": "gigs-musician-v1",
+  "body": [
+    {
+      "format": "json-render@0.24",
+      "spec": {
+        "elements": {
+          "post": {
+            "props": {
+              "listType": "band",
+              "lists": [
+                {
+                  "id": "seen",
+                  "label": "Seen live"
+                },
+                {
+                  "id": "want",
+                  "label": "Want to see"
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}
