@@ -1,0 +1,147 @@
+{
+  "$schema": "stufftr:manifest@0.1.0",
+  "id": "concert-review-v1",
+  "version": "0.1.0",
+  "metadata": {
+    "name": "Concert review",
+    "description": "How a gig was: the band, the night, photos"
+  },
+  "body": [
+    {
+      "format": "json-render@0.24",
+      "spec": {
+        "root": "post",
+        "elements": {
+          "post": {
+            "type": "StrPost",
+            "props": {
+              "alt": {
+                "pattern": "Concert review: ${title}, ${rating} of 5",
+                "mode": "text"
+              }
+            },
+            "children": [
+              "title",
+              "bands",
+              "rating",
+              "review",
+              "genres",
+              "photos"
+            ]
+          },
+          "title": {
+            "type": "StrText",
+            "props": {
+              "label": "Which concert",
+              "type": "string",
+              "required": true,
+              "mapTo": [
+                {
+                  "kind": 30078,
+                  "target": "tag",
+                  "tagName": "title"
+                }
+              ]
+            },
+            "children": []
+          },
+          "bands": {
+            "type": "StrEntity",
+            "props": {
+              "label": "Bands",
+              "type": "ref[]",
+              "entityManifest": "gigs-musician-v1",
+              "mapTo": [
+                {
+                  "kind": 30078,
+                  "target": "tag",
+                  "tagName": "a"
+                },
+                {
+                  "kind": 30078,
+                  "target": "content",
+                  "path": "bands"
+                }
+              ]
+            },
+            "children": []
+          },
+          "rating": {
+            "type": "StrStars",
+            "props": {
+              "label": "Rating",
+              "type": "number",
+              "schema": {
+                "minimum": 1,
+                "maximum": 5
+              },
+              "required": true,
+              "mapTo": [
+                {
+                  "kind": 30078,
+                  "target": "content",
+                  "path": "rating"
+                }
+              ]
+            },
+            "children": []
+          },
+          "review": {
+            "type": "StrMarkdown",
+            "props": {
+              "label": "Review",
+              "schema": {
+                "type": "string",
+                "maxLength": 5000
+              },
+              "mapTo": [
+                {
+                  "kind": 30078,
+                  "target": "content",
+                  "path": "review"
+                }
+              ]
+            },
+            "children": []
+          },
+          "genres": {
+            "type": "StrHashtag",
+            "props": {
+              "label": "Genres",
+              "type": "string[]",
+              "mapTo": [
+                {
+                  "kind": 30078,
+                  "target": "tag",
+                  "tagName": "t"
+                }
+              ]
+            },
+            "children": []
+          },
+          "photos": {
+            "type": "StrMedia",
+            "props": {
+              "label": "Photos",
+              "type": "string[]",
+              "schema": {
+                "maxItems": 6
+              },
+              "accept": [
+                "image/*"
+              ],
+              "mapTo": [
+                {
+                  "kind": 30078,
+                  "target": "tag",
+                  "tagName": "r"
+                }
+              ]
+            },
+            "children": []
+          }
+        }
+      }
+    }
+  ]
+}
