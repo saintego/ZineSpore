@@ -2,6 +2,8 @@
 
 Guidance for AI agents and humans working in this repo. Claude Code reads it through CLAUDE.md.
 
+**Reuse before you write:** the first section of the [kit's AGENTS.md](https://github.com/stufftr-org/kit/blob/main/AGENTS.md) holds here too, for code, manifests and text. Read it before you write anything: search first, use what is there, and ask the user before you write something new. What the kit can't do yet is an issue in the kit, not code here.
+
 ## Where things go
 
 - **Issues are the plan.** Every feature, fix, open decision and piece of work is a GitHub issue. A new idea becomes an issue first, not a new section in IDEAS.md.
