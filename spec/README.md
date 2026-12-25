@@ -9,21 +9,21 @@ The definition of the first ZineSpore page ([#49](https://github.com/saintego/zi
 
 The gig and the band page come from the kit's gigs example, as other apps use them too. The gig itself is `gigs-gig-v1` from the kit's `examples/gigs`.
 
-## Sections, compared with marastmusic.com (2026-12-25)
+## Sections, compared with a music webzine
 
-| Marast | Here |
+| A music webzine | Here |
 |---|---|
-| Akce, Přidat akci | Gigs (list or month), Add a gig, calendar file |
-| Novinky | News: ours, and from bands, labels and other zines |
-| Články: Recenze, Reporty, Rozhovory, Alba měsíce, Ostatní | Articles: album reviews, concert reviews, interviews, album of the month, other |
-| Galerie | Photos |
-| Diskuze | Talk: latest comments, and our chat |
+| Events, add an event | Gigs (list or month), Add a gig, calendar file |
+| News | News: ours, and from bands, labels and other zines |
+| Articles: reviews, reports, interviews, albums of the month, other | Articles: album reviews, concert reviews, interviews, album of the month, other |
+| Gallery | Photos |
+| Discussion | Talk: latest comments, and our chat |
 | Day and night | Look: Zine, Light, Dark |
-| Podporujeme (festivals) | not yet: a festival is a topic at Marast; here it could be a page of its own |
-| Spotify playlists | not yet: stufftr-org/kit#59 |
-| Nejčtenější (most read) | left out: nobody counts readers on Nostr |
+| Festivals | not yet: here a festival could be a page of its own |
+| Playlists | not yet: stufftr-org/kit#59 |
+| Most read | left out: nobody counts readers on Nostr |
 
-Not at Marast: map, band pages, own lists.
+Usually not in a webzine: map, band pages, own lists.
 
 ## Tried on 2026-12-25
 
