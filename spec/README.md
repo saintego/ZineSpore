@@ -31,6 +31,8 @@ With test data on the kit's `main` (`d442506b`), in Chromium. Working: gigs with
 
 **Needs from the kit**
 - Forms on a page: stufftr-org/kit#799. Until then "Add a gig" and writing reviews stay empty.
+- A list finds the posts of a type written inside the page only with its kind named: stufftr-org/kit#802
+- "Ask to join": stufftr-org/kit#803
 - `StrCalendarImport`: stufftr-org/kit#775
 - `StrChat` (the chat exists, its part for pages doesn't): stufftr-org/kit#743
 - The app shows a page's sections in its own menu: stufftr-org/kit#718
@@ -40,5 +42,5 @@ With test data on the kit's `main` (`d442506b`), in Chromium. Working: gigs with
 
 **Open**
 - The menu: its entries can't be folded today, and on a phone it fills the screen (stufftr-org/kit#718).
-- Articles and reviews show in full, one under another. A zine wants short entries with a picture, a title and the author.
+- Articles and reviews show in full, one under another: short entries are stufftr-org/kit#801.
 - How the list of friends is edited.
