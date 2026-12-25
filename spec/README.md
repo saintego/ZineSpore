@@ -14,7 +14,7 @@ The gig and the band page come from the kit's gigs example, as other apps use th
 | Marast | Here |
 |---|---|
 | Akce, Přidat akci | Gigs (list or month), Add a gig, calendar file |
-| Novinky | Feed: ours, and from bands, labels and other zines |
+| Novinky | News: ours, and from bands, labels and other zines |
 | Články: Recenze, Reporty, Rozhovory, Alba měsíce, Ostatní | Articles: album reviews, concert reviews, interviews, album of the month, other |
 | Galerie | Photos |
 | Diskuze | Talk: latest comments, and our chat |
@@ -27,7 +27,7 @@ Not at Marast: map, band pages, own lists.
 
 ## Tried on 2026-12-25
 
-With test data on the kit's `main` (`d442506b`), in Chromium. Working: gigs with filter and month, feed, articles, both reviews (showing), bands and "Seen live", photos, comments, the three looks. Not seen working: the map's pins.
+With test data on the kit's `main` (`d442506b`), in Chromium. Working: gigs with filter and month, news, articles, both reviews (showing), bands and "Seen live", photos, comments, the three looks. Not seen working: the map's pins.
 
 **Needs from the kit**
 - Forms on a page: stufftr-org/kit#799. Until then "Add a gig" and writing reviews stay empty.

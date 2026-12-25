@@ -52,7 +52,7 @@
             },
             "children": [
               "gigs",
-              "feed",
+              "news",
               "articles",
               "bands",
               "gallery",
@@ -800,10 +800,10 @@
             },
             "children": []
           },
-          "feed": {
+          "news": {
             "type": "StrSection",
             "props": {
-              "label": "Feed"
+              "label": "News"
             },
             "children": [
               "posts",
