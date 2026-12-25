@@ -4,20 +4,18 @@ The definition of the first ZineSpore page ([#49](https://github.com/saintego/zi
 
 | File | What it is |
 |---|---|
-| `page.json` | The page: its sections, whose posts they show, the looks |
-| `concertReview.json`, `albumReview.json` | Two new kinds of review |
+| `page.json` | Everything of the page in one JSON: its sections, whose posts they show, the looks, and the two review types, written inside it (`concertForm`, `albumForm`) |
 | `band.json` | The band page of the kit's gigs example, with the lists "Seen live" and "Want to see" |
 
-The gig itself is `gigs-gig-v1` from the kit's `examples/gigs`.
+The gig and the band page come from the kit's gigs example, as other apps use them too. The gig itself is `gigs-gig-v1` from the kit's `examples/gigs`.
 
 ## Sections, compared with marastmusic.com (2026-12-25)
 
 | Marast | Here |
 |---|---|
 | Akce, Přidat akci | Gigs (list or month), Add a gig, calendar file |
-| Novinky | News: ours, and from bands, labels and other zines |
-| Rozhovory, Alba měsíce, Ostatní | Articles, by topic |
-| Recenze, Reporty | Reviews: albums, concerts |
+| Novinky | Feed: ours, and from bands, labels and other zines |
+| Články: Recenze, Reporty, Rozhovory, Alba měsíce, Ostatní | Articles: album reviews, concert reviews, interviews, album of the month, other |
 | Galerie | Photos |
 | Diskuze | Talk: latest comments, and our chat |
 | Day and night | Look: Zine, Light, Dark |
@@ -29,7 +27,7 @@ Not at Marast: map, band pages, own lists.
 
 ## Tried on 2026-12-25
 
-With test data on the kit's `main` (`d442506b`), in Chromium. Working: gigs with filter and month, news, articles, both reviews (showing), bands and "Seen live", photos, comments, the three looks. Not seen working: the map's pins.
+With test data on the kit's `main` (`d442506b`), in Chromium. Working: gigs with filter and month, feed, articles, both reviews (showing), bands and "Seen live", photos, comments, the three looks. Not seen working: the map's pins.
 
 **Needs from the kit**
 - Forms on a page: stufftr-org/kit#799. Until then "Add a gig" and writing reviews stay empty.
@@ -38,7 +36,9 @@ With test data on the kit's `main` (`d442506b`), in Chromium. Working: gigs with
 - The app shows a page's sections in its own menu: stufftr-org/kit#718
 - Richer band and venue pages: stufftr-org/kit#495, with AI fill stufftr-org/kit#670
 
+**How somebody gets in (Jan, 2026-12-25):** they see the public part, press "Ask to join", Jan gets a private message, adds them to the chat, and with it they see what the group shares. Every kind of post (a gig, a review) can be public or only for the group. When Jan adds somebody, the app asks whether to follow them and put them on the public list too. The group chat is on Marmot.
+
 **Open**
+- The menu: its entries can't be folded today, and on a phone it fills the screen (stufftr-org/kit#718).
 - Articles and reviews show in full, one under another. A zine wants short entries with a picture, a title and the author.
 - How the list of friends is edited.
-- How somebody asks to join the chat.
