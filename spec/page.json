@@ -122,7 +122,6 @@
             "type": "StrAgenda",
             "props": {
               "authors": "30000:JAN:prague-gigs",
-              "postType": "30078:JAN:stufftr:gigs-gig-v1",
               "tags": {
                 "t": {
                   "$state": "/genre"
@@ -132,9 +131,8 @@
                 "$bindState": "/view"
               },
               "eventZones": true,
-              "lockFilters": [
-                "authors"
-              ]
+              "near": "u2fkb",
+              "nearName": "Prague"
             },
             "children": []
           },

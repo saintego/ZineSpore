@@ -40,6 +40,8 @@ With test data on the kit's `main` (`d442506b`), in Chromium. Working: gigs with
 
 **How somebody gets in (Jan, 2026-12-25):** they see the public part, press "Ask to join", Jan gets a private message, adds them to the chat, and with it they see what the group shares. Every kind of post (a gig, a review) can be public or only for the group. When Jan adds somebody, the app asks whether to follow them and put them on the public list too. The group chat is on Marmot.
 
+**Whose gigs show (Jan, 2026-12-29):** those of the people on the list, in and around Prague. A reader can take away the people and sees everyone's gigs there, from any calendar app. Taking away the area too: stufftr-org/kit#710.
+
 **Open**
 - The menu: its entries can't be folded today, and on a phone it fills the screen (stufftr-org/kit#718).
 - Articles and reviews show in full, one under another: short entries are stufftr-org/kit#801.
