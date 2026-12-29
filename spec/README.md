@@ -1,6 +1,6 @@
 # First page: early spec
 
-The definition of the first ZineSpore page ([#49](https://github.com/saintego/zinespore/issues/49)), in the kit's manifest format. **An early spec:** it is updated before building, and nothing here is published. `JAN` stands for the public key of the account that publishes it.
+The definition of the first ZineSpore page ([#49](https://github.com/saintego/zinespore/issues/49)), in the kit's manifest format. **An early spec:** it is updated before building, and nothing here is published. `JAN` stands for the public key of the account that publishes it. `GROUP` for the group chat's id.
 
 | File | What it is |
 |---|---|
@@ -25,18 +25,15 @@ The gig and the band page come from the kit's gigs example, as other apps use th
 
 Usually not in a webzine: map, band pages, own lists.
 
-## Tried on 2026-12-25
+## Tried on 2026-12-29
 
-With test data on the kit's `main` (`d442506b`), in Chromium. Working: gigs with filter and month, news, articles, both reviews (showing), bands and "Seen live", photos, comments, the three looks. Not seen working: the map's pins.
+With test data in Chromium (desktop size), on the kit of stufftr-org/kit#1032. Working: gigs with filter, "Add a gig" and both review forms open, talk with comments, the looks. The page fits the manifest's schema. Not seen working: the map's pins, publishing from the forms.
 
 **Needs from the kit**
-- Forms on a page: stufftr-org/kit#799. Until then "Add a gig" and writing reviews stay empty.
-- A list finds the posts of a type written inside the page only with its kind named: stufftr-org/kit#802
+- Gigs from lists of calendars and venues, and places by several names ("Prague", "Praha"): stufftr-org/kit#1028, stufftr-org/kit#1031
+- A spam filter, before gigs found by a hashtag or a venue show: stufftr-org/kit#725
 - "Ask to join": stufftr-org/kit#803
-- `StrCalendarImport`: stufftr-org/kit#775
-- `StrChat` (the chat exists, its part for pages doesn't): stufftr-org/kit#743
-- The app shows a page's sections in its own menu: stufftr-org/kit#718
-- Richer band and venue pages: stufftr-org/kit#495, with AI fill stufftr-org/kit#670
+- AI fill: comes with the app after stufftr-org/kit#1032. The keys are the reader's and are set in the app, so the page needs nothing for them
 
 **How somebody gets in (Jan, 2026-12-25):** they see the public part, press "Ask to join", Jan gets a private message, adds them to the chat, and with it they see what the group shares. Every kind of post (a gig, a review) can be public or only for the group. When Jan adds somebody, the app asks whether to follow them and put them on the public list too. The group chat is on Marmot.
 
@@ -44,5 +41,5 @@ With test data on the kit's `main` (`d442506b`), in Chromium. Working: gigs with
 
 **Open**
 - The menu: its entries can't be folded today, and on a phone it fills the screen (stufftr-org/kit#718).
-- Articles and reviews show in full, one under another: short entries are stufftr-org/kit#801.
+- Articles and reviews show in full, one under another: use the kit's short entries (stufftr-org/kit#801, done)?
 - How the list of friends is edited.

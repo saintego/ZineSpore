@@ -504,7 +504,9 @@
           },
           "chat": {
             "type": "StrChat",
-            "props": {},
+            "props": {
+              "conversation": "marmot:GROUP"
+            },
             "children": []
           },
           "settings": {
