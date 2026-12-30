@@ -99,10 +99,9 @@
             "children": []
           },
           "views": {
-            "type": "StrCombo",
+            "type": "StrSegmented",
             "props": {
               "label": "View",
-              "single": true,
               "options": [
                 {
                   "value": "list",
