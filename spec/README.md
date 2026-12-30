@@ -20,7 +20,7 @@ The gig and the band page come from the kit's gigs example, as other apps use th
 | Articles: reviews, reports, interviews, albums of the month, other | Articles: album reviews, concert reviews, interviews, album of the month, other |
 | Gallery | Photos |
 | Discussion | Our chat: "Ask to join". Comments stand under each post, not in a list of their own (Jan, 2026-12-30) |
-| Day and night | Look: Zine, Light, Dark |
+| Day and night | Look: Zine, beside Auto, Light and Dark, which are always there. Inside an app: "Add to my themes" |
 | Festivals | not yet: here a festival could be a page of its own |
 | Playlists | not yet: stufftr-org/kit#59 |
 | Most read | left out: nobody counts readers on Nostr |
@@ -46,8 +46,6 @@ As a draft in the app, with test data in Chromium (desktop and phone size), on t
 **Before publishing,** the three gig types are published from the zine's account too, as the page looks for them there.
 
 **Needs from the kit**
-- Our chat on the page for its members: stufftr-org/kit#1058
-- The zine's look, offered to the app's themes: stufftr-org/kit#924 (decided)
 - A spam filter, as anyone's gig near Prague shows: stufftr-org/kit#725
 
 **How somebody gets in (Jan, 2026-12-25):** they see the public part, press "Ask to join", Jan gets a private message, adds them to the chat, and with it they see what the group shares. Every kind of post (a gig, a review) can be public or only for the group. When Jan adds somebody, the app asks whether to follow them and put them on the public list too. The group chat is on Marmot.

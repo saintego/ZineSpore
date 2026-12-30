@@ -687,20 +687,6 @@
                       }
                     }
                   }
-                },
-                {
-                  "label": "Light",
-                  "theme": {
-                    "design": "material",
-                    "scheme": "light"
-                  }
-                },
-                {
-                  "label": "Dark",
-                  "theme": {
-                    "design": "material",
-                    "scheme": "dark"
-                  }
                 }
               ],
               "theme": {
@@ -993,18 +979,8 @@
               "label": "Look"
             },
             "children": [
-              "lookHelp",
               "theme"
             ]
-          },
-          "lookHelp": {
-            "type": "StrNotice",
-            "props": {
-              "label": "Zine, Light or Dark",
-              "text": "On the page's own site you choose its look here. Inside an app, the app's own look stays.",
-              "hideable": true
-            },
-            "children": []
           },
           "interviewsTab": {
             "type": "StrSection",
