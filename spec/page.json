@@ -178,7 +178,9 @@
           "gigForm": {
             "type": "StrPost",
             "props": {
-              "postType": "calendar-event-v1"
+              "postType": {
+                "$template": "30078:${/host/user/pubkey}:stufftr:gigs-gig-v1"
+              }
             },
             "children": []
           },
@@ -196,7 +198,11 @@
           },
           "calendar": {
             "type": "StrCalendarImport",
-            "props": {},
+            "props": {
+              "postType": {
+                "$template": "30078:${/host/user/pubkey}:stufftr:gigs-gig-v1"
+              }
+            },
             "children": []
           },
           "posts": {
@@ -350,7 +356,7 @@
             "type": "StrFeed",
             "props": {
               "kinds": [
-                30078
+                34259
               ],
               "filters": [
                 {
@@ -369,11 +375,11 @@
                   }
                 }
               ],
-              "manifests": [
-                "prague-gigs#concertForm"
-              ],
               "itemHeight": 320,
-              "itemWidth": 260
+              "itemWidth": 260,
+              "postType": {
+                "$template": "30078:${/host/user/pubkey}:stufftr:prague-gigs#concertForm"
+              }
             },
             "children": []
           },
@@ -393,18 +399,39 @@
             "type": "StrPost",
             "props": {
               "alt": {
-                "pattern": "Concert review: ${title}, ${rating} of 5",
+                "pattern": "Concert review: ${concertTitle}, ${concertRating}",
                 "mode": "text"
               },
-              "title": "Concert review"
+              "title": "Concert review",
+              "fixedTags": [
+                {
+                  "kind": 34259,
+                  "tag": [
+                    "m",
+                    "concert"
+                  ]
+                }
+              ],
+              "dTagTemplate": {
+                "pattern": "${concertTitle}-(concert)",
+                "mode": "raw"
+              },
+              "preview": [
+                "concertPhotos",
+                "concertTitle",
+                "concertRating",
+                "concertBands",
+                "concertReview",
+                "concertGenres"
+              ]
             },
             "children": [
-              "concertForm-title",
-              "concertForm-bands",
-              "concertForm-rating",
-              "concertForm-review",
-              "concertForm-genres",
-              "concertForm-photos"
+              "concertTitle",
+              "concertBands",
+              "concertRating",
+              "concertReview",
+              "concertGenres",
+              "concertPhotos"
             ]
           },
           "albums": {
@@ -421,7 +448,7 @@
             "type": "StrFeed",
             "props": {
               "kinds": [
-                30078
+                34259
               ],
               "filters": [
                 {
@@ -440,11 +467,11 @@
                   }
                 }
               ],
-              "manifests": [
-                "prague-gigs#albumForm"
-              ],
               "itemHeight": 320,
-              "itemWidth": 260
+              "itemWidth": 260,
+              "postType": {
+                "$template": "30078:${/host/user/pubkey}:stufftr:prague-gigs#albumForm"
+              }
             },
             "children": []
           },
@@ -464,19 +491,39 @@
             "type": "StrPost",
             "props": {
               "alt": {
-                "pattern": "Album review: ${album}, ${rating} of 5",
+                "pattern": "Album review: ${albumAlbum}, ${albumRating}",
                 "mode": "text"
               },
-              "title": "Album review"
+              "title": "Album review",
+              "fixedTags": [
+                {
+                  "kind": 34259,
+                  "tag": [
+                    "m",
+                    "album"
+                  ]
+                }
+              ],
+              "dTagTemplate": {
+                "pattern": "${albumAlbum}-(album)",
+                "mode": "raw"
+              },
+              "preview": [
+                "albumAlbum",
+                "albumRating",
+                "albumBands",
+                "albumReview",
+                "albumGenres"
+              ]
             },
             "children": [
-              "albumForm-album",
-              "albumForm-bands",
-              "albumForm-year",
-              "albumForm-rating",
-              "albumForm-review",
-              "albumForm-listen",
-              "albumForm-genres"
+              "albumAlbum",
+              "albumBands",
+              "albumYear",
+              "albumRating",
+              "albumReview",
+              "albumListen",
+              "albumGenres"
             ]
           },
           "bands": {
@@ -493,7 +540,6 @@
           "allBands": {
             "type": "StrEntities",
             "props": {
-              "dTagSuffix": "-musician",
               "filters": [
                 {
                   "authors": [
@@ -505,6 +551,9 @@
                         "$template": "30000:${/host/user/pubkey}:stufftr:zine-people"
                       }
                     }
+                  ],
+                  "manifests": [
+                    "gigs-musician-v1"
                   ]
                 }
               ]
@@ -552,7 +601,7 @@
               "label": "Photos",
               "kinds": [
                 20,
-                30078,
+                34259,
                 31923
               ],
               "filters": [
@@ -589,6 +638,7 @@
               "postsLabel": "Gigs and reviews",
               "kinds": [
                 1,
+                34259,
                 30078,
                 31923
               ],
@@ -659,7 +709,7 @@
             },
             "children": []
           },
-          "concertForm-title": {
+          "concertTitle": {
             "type": "StrText",
             "props": {
               "label": "Which concert",
@@ -667,7 +717,7 @@
               "required": true,
               "mapTo": [
                 {
-                  "kind": 30078,
+                  "kind": 34259,
                   "target": "tag",
                   "tagName": "title"
                 }
@@ -675,7 +725,7 @@
             },
             "children": []
           },
-          "concertForm-bands": {
+          "concertBands": {
             "type": "StrEntity",
             "props": {
               "label": "Bands",
@@ -683,20 +733,15 @@
               "entityManifest": "gigs-musician-v1",
               "mapTo": [
                 {
-                  "kind": 30078,
+                  "kind": 34259,
                   "target": "tag",
                   "tagName": "a"
-                },
-                {
-                  "kind": 30078,
-                  "target": "content",
-                  "path": "bands"
                 }
               ]
             },
             "children": []
           },
-          "concertForm-rating": {
+          "concertRating": {
             "type": "StrStars",
             "props": {
               "label": "Rating",
@@ -708,15 +753,22 @@
               "required": true,
               "mapTo": [
                 {
-                  "kind": 30078,
-                  "target": "content",
-                  "path": "rating"
+                  "kind": 34259,
+                  "target": "tag",
+                  "tagName": "s",
+                  "scale": "stars"
+                },
+                {
+                  "kind": 34259,
+                  "target": "tag",
+                  "tagName": "rating",
+                  "scale": "fraction"
                 }
               ]
             },
             "children": []
           },
-          "concertForm-review": {
+          "concertReview": {
             "type": "StrMarkdown",
             "props": {
               "label": "Review",
@@ -726,22 +778,21 @@
               },
               "mapTo": [
                 {
-                  "kind": 30078,
-                  "target": "content",
-                  "path": "review"
+                  "kind": 34259,
+                  "target": "content"
                 }
               ]
             },
             "children": []
           },
-          "concertForm-genres": {
+          "concertGenres": {
             "type": "StrHashtag",
             "props": {
               "label": "Genres",
               "type": "string[]",
               "mapTo": [
                 {
-                  "kind": 30078,
+                  "kind": 34259,
                   "target": "tag",
                   "tagName": "t"
                 }
@@ -749,7 +800,7 @@
             },
             "children": []
           },
-          "concertForm-photos": {
+          "concertPhotos": {
             "type": "StrMedia",
             "props": {
               "label": "Photos",
@@ -762,16 +813,16 @@
               ],
               "mapTo": [
                 {
-                  "kind": 30078,
+                  "kind": 34259,
                   "target": "tag",
-                  "tagName": "r"
+                  "tagName": "imeta"
                 }
               ],
-              "attachTo": "concertForm-review"
+              "attachTo": "concertReview"
             },
             "children": []
           },
-          "albumForm-album": {
+          "albumAlbum": {
             "type": "StrText",
             "props": {
               "label": "Album",
@@ -779,7 +830,7 @@
               "required": true,
               "mapTo": [
                 {
-                  "kind": 30078,
+                  "kind": 34259,
                   "target": "tag",
                   "tagName": "title"
                 }
@@ -787,7 +838,7 @@
             },
             "children": []
           },
-          "albumForm-bands": {
+          "albumBands": {
             "type": "StrEntity",
             "props": {
               "label": "Band",
@@ -795,35 +846,30 @@
               "entityManifest": "gigs-musician-v1",
               "mapTo": [
                 {
-                  "kind": 30078,
+                  "kind": 34259,
                   "target": "tag",
                   "tagName": "a"
-                },
-                {
-                  "kind": 30078,
-                  "target": "content",
-                  "path": "bands"
                 }
               ]
             },
             "children": []
           },
-          "albumForm-year": {
+          "albumYear": {
             "type": "StrNumber",
             "props": {
               "label": "Year",
               "type": "number",
               "mapTo": [
                 {
-                  "kind": 30078,
-                  "target": "content",
-                  "path": "year"
+                  "kind": 34259,
+                  "target": "tag",
+                  "tagName": "year"
                 }
               ]
             },
             "children": []
           },
-          "albumForm-rating": {
+          "albumRating": {
             "type": "StrStars",
             "props": {
               "label": "Rating",
@@ -835,15 +881,22 @@
               "required": true,
               "mapTo": [
                 {
-                  "kind": 30078,
-                  "target": "content",
-                  "path": "rating"
+                  "kind": 34259,
+                  "target": "tag",
+                  "tagName": "s",
+                  "scale": "stars"
+                },
+                {
+                  "kind": 34259,
+                  "target": "tag",
+                  "tagName": "rating",
+                  "scale": "fraction"
                 }
               ]
             },
             "children": []
           },
-          "albumForm-review": {
+          "albumReview": {
             "type": "StrMarkdown",
             "props": {
               "label": "Review",
@@ -853,22 +906,21 @@
               },
               "mapTo": [
                 {
-                  "kind": 30078,
-                  "target": "content",
-                  "path": "review"
+                  "kind": 34259,
+                  "target": "content"
                 }
               ]
             },
             "children": []
           },
-          "albumForm-listen": {
+          "albumListen": {
             "type": "StrLinks",
             "props": {
               "label": "Listen",
               "type": "string[]",
               "mapTo": [
                 {
-                  "kind": 30078,
+                  "kind": 34259,
                   "target": "tag",
                   "tagName": "r"
                 }
@@ -876,14 +928,14 @@
             },
             "children": []
           },
-          "albumForm-genres": {
+          "albumGenres": {
             "type": "StrHashtag",
             "props": {
               "label": "Genres",
               "type": "string[]",
               "mapTo": [
                 {
-                  "kind": 30078,
+                  "kind": 34259,
                   "target": "tag",
                   "tagName": "t"
                 }
