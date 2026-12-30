@@ -57,7 +57,7 @@
               "bands",
               "gallery",
               "map",
-              "talk",
+              "chat",
               "lists",
               "look"
             ]
@@ -608,46 +608,6 @@
             },
             "children": []
           },
-          "talk": {
-            "type": "StrSection",
-            "props": {
-              "label": "Talk"
-            },
-            "children": [
-              "comments",
-              "group"
-            ]
-          },
-          "comments": {
-            "type": "StrFeed",
-            "props": {
-              "label": "Comments on what we wrote",
-              "kinds": [
-                1111
-              ],
-              "limit": 10,
-              "filters": [
-                {
-                  "#P": [
-                    {
-                      "$state": "/host/user/pubkey"
-                    },
-                    {
-                      "$list": {
-                        "$template": "30000:${/host/user/pubkey}:stufftr:zine-people"
-                      }
-                    }
-                  ],
-                  "#K": [
-                    "30023",
-                    "30078",
-                    "31923"
-                  ]
-                }
-              ]
-            },
-            "children": []
-          },
           "theme": {
             "type": "StrThemeEditor",
             "props": {
@@ -975,15 +935,6 @@
             },
             "children": []
           },
-          "group": {
-            "type": "StrSection",
-            "props": {
-              "label": "Our chat"
-            },
-            "children": [
-              "join"
-            ]
-          },
           "look": {
             "type": "StrSection",
             "props": {
@@ -1092,6 +1043,15 @@
             "visible": {
               "$state": "/host/signedIn"
             }
+          },
+          "chat": {
+            "type": "StrSection",
+            "props": {
+              "label": "Our chat"
+            },
+            "children": [
+              "join"
+            ]
           }
         }
       }

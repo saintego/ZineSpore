@@ -19,7 +19,7 @@ The gig and the band page come from the kit's gigs example, as other apps use th
 | News | News: ours, and from bands, labels and other zines |
 | Articles: reviews, reports, interviews, albums of the month, other | Articles: album reviews, concert reviews, interviews, album of the month, other |
 | Gallery | Photos |
-| Discussion | Talk: latest comments, and "Ask to join" our chat |
+| Discussion | Our chat: "Ask to join". Comments stand under each post, not in a list of their own (Jan, 2026-12-30) |
 | Day and night | Look: Zine, Light, Dark |
 | Festivals | not yet: here a festival could be a page of its own |
 | Playlists | not yet: stufftr-org/kit#59 |
@@ -34,19 +34,18 @@ Usually not in a webzine: map, band pages, own lists.
 | Gigs | Everyone's around Prague, by coordinates or by "Prague" or "Praha" in the location; and those on the calendars and at the venues of the lists, wherever they are |
 | News, articles, bands, photos | Ours, and those of the people on the list "Zine people" |
 | News from bands, labels and other zines | Of the people on the list "Zine press" |
-| Talk | Comments by anybody on what we wrote |
 
 The lists are made and changed in the section Lists. A list can hold other lists. A reader can take away or add filters.
 
 ## Tried on 2026-12-30
 
-As a draft in the app, with test data in Chromium (desktop and phone size), on stufftr-org/kit#1060, **which it needs**: gigs, articles by kind, a band's page, comments on ours and not our own elsewhere, lists made on the page whose posts show at once, the forms open. **Not tried:** real relays, publishing from the forms, the map's pins, "Ask to join" with a second person.
+As a draft in the app, with test data in Chromium (desktop and phone size), on the kit's `main` with stufftr-org/kit#1060: gigs, articles by kind, a band's page, lists made on the page whose posts show at once, the forms open. **Not tried:** real relays, publishing from the forms, the map's pins, "Ask to join" with a second person.
 
 **Left out until something is published:** the gig form is the kit's calendar event, as `gigs-gig-v1` (with bands and venue pages) has no published address yet. The review forms look for `gigs-musician-v1`, which may find no bands for the same reason.
 
 **Needs from the kit**
 - Our chat on the page for its members: stufftr-org/kit#1058
-- The zine's look as a choice inside an app: stufftr-org/kit#924
+- The zine's look, offered to the app's themes: stufftr-org/kit#924 (decided)
 - A spam filter, as anyone's gig near Prague shows: stufftr-org/kit#725
 - Reviews in the kind other apps read: stufftr-org/kit#1004
 
