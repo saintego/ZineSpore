@@ -32,19 +32,21 @@ Usually not in a webzine: map, band pages, own lists.
 | Section | Shows |
 |---|---|
 | Gigs | Everyone's around Prague, by coordinates or by "Prague" or "Praha" in the location; and those on the calendars and at the venues of the lists, wherever they are |
-| News, articles, reviews, bands, photos, comments | Ours, and those of the people on the list "Zine people" |
+| News, articles, bands, photos | Ours, and those of the people on the list "Zine people" |
 | News from bands, labels and other zines | Of the people on the list "Zine press" |
+| Talk | Comments by anybody on what we wrote |
 
-The lists are made and changed in the section Lists, by their names. A reader can take away or add filters.
+The lists are made and changed in the section Lists. A list can hold other lists. A reader can take away or add filters.
 
 ## Tried on 2026-12-30
 
-As a draft in the app, with test data in Chromium (desktop size), on the kit's `main` (16ec0f88): the draft is saved and opens; gigs near Prague and ones that only say "Praha" show, one in Berlin doesn't; lists of people and calendars are made on the page, and after a reload their posts show. **Not tried:** real relays, publishing from the forms, the map's pins, "Ask to join" with a second person.
+As a draft in the app, with test data in Chromium (desktop and phone size), on stufftr-org/kit#1060, **which it needs**: gigs, articles by kind, a band's page, comments on ours and not our own elsewhere, lists made on the page whose posts show at once, the forms open. **Not tried:** real relays, publishing from the forms, the map's pins, "Ask to join" with a second person.
 
 **Left out until something is published:** the gig form is the kit's calendar event, as `gigs-gig-v1` (with bands and venue pages) has no published address yet. The review forms look for `gigs-musician-v1`, which may find no bands for the same reason.
 
 **Needs from the kit**
-- A list made on the page counts only after a reload: stufftr-org/kit#1055
+- Our chat on the page for its members: stufftr-org/kit#1058
+- The zine's look as a choice inside an app: stufftr-org/kit#924
 - A spam filter, as anyone's gig near Prague shows: stufftr-org/kit#725
 - Reviews in the kind other apps read: stufftr-org/kit#1004
 
