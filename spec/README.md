@@ -1,6 +1,8 @@
 # First page: early spec
 
-The definition of the first ZineSpore page ([#49](https://github.com/saintego/zinespore/issues/49)), in the kit's manifest format. **An early spec:** it is updated before building, and nothing here is published. `JAN` stands for the public key of the account that publishes it.
+The definition of the first ZineSpore page ([#49](https://github.com/saintego/zinespore/issues/49)), in the kit's manifest format. **An early spec:** nothing here is published.
+
+**Try it as a draft:** copy [page.json](page.json), in [app.stufftr.org](https://app.stufftr.org) press "New", then "From JSON or a file", or drop the file on the app, and save the draft. Only you have it. First do the same with the kit's own gig types, from its gigs example: `gigs-musician-v1`, `event-media-v1`, `gigs-gig-v1`; without them "Add a gig" says that it couldn't be loaded. No account is written into it: "us", the lists and the admin are whoever opens the page. **Before it is published,** each `${/host/user/pubkey}` and `/host/user/pubkey` in it becomes the public key of the zine's account, else every reader would see a page of their own.
 
 | File | What it is |
 |---|---|
@@ -17,30 +19,39 @@ The gig and the band page come from the kit's gigs example, as other apps use th
 | News | News: ours, and from bands, labels and other zines |
 | Articles: reviews, reports, interviews, albums of the month, other | Articles: album reviews, concert reviews, interviews, album of the month, other |
 | Gallery | Photos |
-| Discussion | Talk: latest comments, and our chat |
-| Day and night | Look: Zine, Light, Dark |
+| Discussion | Our chat: "Ask to join". Comments stand under each post, not in a list of their own (Jan, 2026-12-30) |
+| Day and night | Look: Zine, "Dark as an assh\*le" and "Flower powerviolence", beside Auto, Light and Dark, which are always there. Inside an app: "Add to my themes" |
 | Festivals | not yet: here a festival could be a page of its own |
 | Playlists | not yet: stufftr-org/kit#59 |
 | Most read | left out: nobody counts readers on Nostr |
 
 Usually not in a webzine: map, band pages, own lists.
 
-## Tried on 2026-12-25
+## Whose posts show
 
-With test data on the kit's `main` (`d442506b`), in Chromium. Working: gigs with filter and month, news, articles, both reviews (showing), bands and "Seen live", photos, comments, the three looks. Not seen working: the map's pins.
+| Section | Shows |
+|---|---|
+| Gigs | Everyone's around Prague, by coordinates or by "Prague" or "Praha" in the location; and those on the calendars and at the venues of the lists, wherever they are |
+| News, articles, bands, photos | Ours, and those of the people on the list "Zine people" |
+| News from bands, labels and other zines | Of the people on the list "Zine press" |
+
+The lists are made and changed in the section Lists. A list can hold other lists. A reader can take away or add filters.
+
+## Tried on 2026-12-30
+
+As a draft in the app, with test data in Chromium (desktop and phone size), on the kit's `main` with stufftr-org/kit#1060: gigs, articles by kind, a band's page, lists made on the page whose posts show at once, the forms open. **Not tried:** real relays, publishing from the forms, the map's pins, "Ask to join" with a second person.
+
+**Reviews** are kind 34259, as other review apps write them, with `m` = `concert` or `album`. The `d` comes from the title: a second review of the same title replaces the author's first.
+
+**Before publishing,** the three gig types are published from the zine's account too, as the page looks for them there.
 
 **Needs from the kit**
-- Forms on a page: stufftr-org/kit#799. Until then "Add a gig" and writing reviews stay empty.
-- A list finds the posts of a type written inside the page only with its kind named: stufftr-org/kit#802
-- "Ask to join": stufftr-org/kit#803
-- `StrCalendarImport`: stufftr-org/kit#775
-- `StrChat` (the chat exists, its part for pages doesn't): stufftr-org/kit#743
-- The app shows a page's sections in its own menu: stufftr-org/kit#718
-- Richer band and venue pages: stufftr-org/kit#495, with AI fill stufftr-org/kit#670
+- A spam filter, as anyone's gig near Prague shows: stufftr-org/kit#725
 
 **How somebody gets in (Jan, 2026-12-25):** they see the public part, press "Ask to join", Jan gets a private message, adds them to the chat, and with it they see what the group shares. Every kind of post (a gig, a review) can be public or only for the group. When Jan adds somebody, the app asks whether to follow them and put them on the public list too. The group chat is on Marmot.
 
+**Whose gigs show (Jan, 2026-12-29):** those of the people on the list, in and around Prague; a reader can take away the people. The draft starts without that filter, as the list is still empty and nothing would show. To decide before publishing.
+
 **Open**
 - The menu: its entries can't be folded today, and on a phone it fills the screen (stufftr-org/kit#718).
-- Articles and reviews show in full, one under another: short entries are stufftr-org/kit#801.
-- How the list of friends is edited.
+- Articles and reviews show in full, one under another: use the kit's short entries (stufftr-org/kit#801, done)?
