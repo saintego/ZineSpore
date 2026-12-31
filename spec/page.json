@@ -686,6 +686,60 @@
                       }
                     }
                   }
+                },
+                {
+                  "label": "Red on black",
+                  "theme": {
+                    "design": "bootstrap",
+                    "scheme": "dark",
+                    "darkSeeds": {
+                      "primary": "#ff4d4d",
+                      "secondary": "#ff8080",
+                      "tertiary": "#ff8080",
+                      "surface": "#0a0a0a",
+                      "gray": "#8f8a8a"
+                    },
+                    "font": "Courier New, Courier, monospace",
+                    "roundness": 0,
+                    "elevation": 0,
+                    "parts": {
+                      "*": {
+                        "media": {
+                          "filter": "brightness(0.75) contrast(1.15) saturate(0.8)"
+                        },
+                        "avatar": {
+                          "filter": "brightness(0.75) contrast(1.15) saturate(0.8)"
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "label": "Hippie",
+                  "theme": {
+                    "design": "material",
+                    "scheme": "light",
+                    "seeds": {
+                      "primary": "#8f0f7a",
+                      "secondary": "#0b6e63",
+                      "tertiary": "#b34700",
+                      "surface": "#ffdc73",
+                      "gray": "#5b3f78"
+                    },
+                    "font": "Trebuchet MS, Verdana, sans-serif",
+                    "roundness": 1,
+                    "elevation": 1,
+                    "parts": {
+                      "*": {
+                        "media": {
+                          "filter": "saturate(1.4)"
+                        },
+                        "avatar": {
+                          "filter": "saturate(1.4)"
+                        }
+                      }
+                    }
+                  }
                 }
               ],
               "theme": {
