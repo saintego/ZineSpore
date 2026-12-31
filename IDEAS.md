@@ -68,13 +68,13 @@ Issues: [sporestr#2](https://github.com/saintego/sporestr/issues/2), [#6](https:
 
 ## Themes
 
-Issues: [sporestr#3](https://github.com/saintego/sporestr/issues/3), [sporestr#20](https://github.com/saintego/sporestr/issues/20)
+Issues: [#2](https://github.com/saintego/zinespore/issues/2), [sporestr#3](https://github.com/saintego/sporestr/issues/3) (how a spore offers themes), [sporestr#20](https://github.com/saintego/sporestr/issues/20)
 
 All three run on the same theme tokens (fonts, palette, image filters) exposed as CSS variables.
 
 1. **Zine (default):** typewriter text, black and white, grayscale images.
-2. **Dark:** red on black, darkened images.
-3. **Hippie:** full of color.
+2. **Dark as an assh\*le:** red on black, darkened images.
+3. **Flower powerviolence:** full of color.
 
 Venues get their own theme on the same token system.
 
