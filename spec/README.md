@@ -20,7 +20,7 @@ The gig and the band page come from the kit's gigs example, as other apps use th
 | Articles: reviews, reports, interviews, albums of the month, other | Articles: album reviews, concert reviews, interviews, album of the month, other |
 | Gallery | Photos |
 | Discussion | Our chat: "Ask to join". Comments stand under each post, not in a list of their own (Jan, 2026-12-30) |
-| Day and night | Look: Zine, Red on black and Hippie, beside Auto, Light and Dark, which are always there. Inside an app: "Add to my themes" |
+| Day and night | Look: Zine, "Dark as an assh\*le" and "Flower powerviolence", beside Auto, Light and Dark, which are always there. Inside an app: "Add to my themes" |
 | Festivals | not yet: here a festival could be a page of its own |
 | Playlists | not yet: stufftr-org/kit#59 |
 | Most read | left out: nobody counts readers on Nostr |
